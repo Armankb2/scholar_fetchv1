@@ -1,0 +1,13 @@
+# Python / Flask / venv
+venv/
+__pycache__/
+*.pyc
+
+# Logs and cache
+progress.log
+*.log
+downloads/
+.env
+
+# macOS files
+.DS_Store

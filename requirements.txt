@@ -1,0 +1,5 @@
+scholarly==1.4.2        # or latest scholarly on PyPI
+SQLAlchemy==2.0.20
+pymysql>=1.1.0
+python-dotenv==1.0.1
+pandas==2.2.0           # for CSV export (optional)
